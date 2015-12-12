@@ -1,1 +1,1 @@
-Koel is written and maintained by [Phan An](http://phanan.net/), and is licensed under MIT.
+[Koel](http://koel.phanan.net/) is written and maintained by [Phan An](http://phanan.net/), and is licensed under MIT.
