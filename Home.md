@@ -1,0 +1,102 @@
+![Showcase](http://koel.phanan.net/dist/img/showcase.png)
+
+**Koel** (also styled as **koel**, with a lowercase k) is a simple web-based personal audio streaming service written in [Vue](http://vuejs.org/) at the client side and [Laravel](http://laravel.com/) on server side. Targetting web developers, Koel embraces some of the more modern web technologies – flexbox, audio and drag-and-drop API to name a few – to do its job.
+
+## Requirements
+
+Koel has two components, each has its own set of requirements:
+
+#### Server
+* PHP 5.6 or later – PHP 7.0 is well tested
+* MySQL or MariaDB. Actually, any DBMS supported by Laravel should work.
+* A capable web server. 
+
+#### Client
+* Any decent web browser will do – Koel has been tested on Chrome 47, Firefox 42, Safari 8 and Opera 34. In theory, Edge should work fine as well. 
+
+## Installation
+Since Koel is written in Vue and Laravel, it is assumed that your server has `npm` and `composer` installed. From your console, run the following commands:
+
+```bash
+cd PUBLIC_DIR
+git clone https://github.com/phanan/koel.git .
+npm install # bower install and gulp will be executed post-installation
+composer install
+```
+
+After composer finishes its installation, modify `.env` with your details. Apart from Laravel’s specific environment variables, Koel requires several others:
+
+* `ADMIN_EMAIL`, `ADMIN_NAME`, `ADMIN_PASSWORD`: Details of the first and only administrator account.
+* `APP_MAX_SCAN_TIME`: The maximum duration for Koel to scan the configured directory for audio files, in seconds. Defaults to 600 (10 minutes). 
+
+After `.env` has been populated, create the database and seed the initial data with:
+
+```bash
+php artisan migrate -f
+php artisan db:seed -f
+```
+
+You should now be able to visit your website and log in with the configured adminstrator details, which can now be safely removed from `.env`.
+
+## Configuration
+
+#### Scanning for Music
+Koel is simple. It doesn’t handle uploading. It doesn’t stream from Spotify. Instead, you upload your songs into a readable directory on your server – preferably outside of your web root dir – and configure Koel to scan and sync it. Such configuration can be found under Manage -> Settings.
+
+You can also scan and sync the configured directory with the artisan `koel:sync` command:
+
+```bash
+$ php artisan koel:sync
+Koel syncing started. All we need now is just a little patience…
+Completed! 931 new or updated songs(s), 0 unchanged song(s), and 7 invalid file(s).
+```
+
+If you want the syncing details, suffix the command with a `-v` flag.
+
+Of course this command can be added as a cron job, for example to run every midnight:
+```
+0 0 * * * cd /home/user/webapps/koel/ && /usr/local/bin/php70 artisan koel:sync >/dev/null 2>&1
+```
+
+As of current, Koel recognizes two audio extensions: `.mp3` and `.ogg`. Others, like `.aac`, may be added in the future.
+
+### Streaming Music
+
+Out of the box Koel supports two so-called “streaming methods”: using native PHP `readfile()` and via Apache’s [mod_xsendfile](https://tn123.org/mod_xsendfile/). When the former works, the latter is wayyy faster and much, much, much more stable, thus highly recommended. I can’t stress this enough: Always install `mod_xsendfile` for Apache if you can; there’s no extra configuration for Koel to recognize and use it for music streaming.
+
+In a next version, support for nginx’s `X-Accel-Redirect` may also be added.
+
+## Usage
+
+Using the client component of Koel is dead simple. If you’ve ever used Spotify, you should feel right at home. As a matter of fact, Koel’s client interface is a shameless rip-off of Spotify’s. You can search, you can sort, you can view by artists or albums, you can create playlists, you can like/unlike songs, and you can create other users to share the vibes. There are a couple of shortcut keys, too, for the nerds:
+
+* `F` to set the focus into global search box
+* `Enter` to play a song. If multiple songs are being selected, `Enter` to add them to the bottom of the queue, `Shift+Enter` queue them to top. Adding a `Shift` into the combo plays the first selected song right away.
+* `Space` to toggle playback
+* `J` to play the next song in queue
+* `K` to play the previous song in queue
+
+## Mobile Support and Limitation
+
+The client component of Koel has a responsive GUI that displays fairly well on a mobile device. Certain functionalities are not available however, due to technology limitation. For instance:
+
+* Shortcut keys don’t work (duh)
+* Seeking doens’t work
+* Volume must be controlled from the system level
+* Next songs can’t be played automatically if the browser is minimized, or if the device is locked
+* On iOS, next and previous songs can’t be controlled from Control Center or lock screen
+* I’m still struggling to force iOS to display the name of the current song instead of the ugly URL.
+
+If you know how to fix these issues and enhance Koel’s experience, read on.
+
+## Contribution
+
+I decided to write Koel out of my desperation of not being able to find a decent albeit simple streaming service that fits my needs. This is my very first hands-on with [Vue](http://vuejs.org/) and ES6, and the code must smell so bad. Heck, I don’t even know how to test the Vueify components! So, **any** contribution is much appreciated. Bug reports? Bug fixes? Code optimization? Test cases? Ideas? Documentation? Please send them my way, pretty please!
+
+## Credits
+
+Koel is built on the shoulder of the giants. My sincere thanks go to:
+* Evan You for the awesome Vue.
+* Taylor Otwell and Graham Campbell for their work on the rocksolid Laravel
+* Jeffrey Way for Laravel Elixir and the amazing Vue series on Laracast
+* The authors of all JavaScript and PHP packages used in the project – I’ve literally got the best of both worlds.
