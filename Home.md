@@ -71,7 +71,7 @@ In a next version, support for nginx’s `X-Accel-Redirect` may also be added.
 Using the client component of Koel is dead simple. If you’ve ever used Spotify, you should feel right at home. As a matter of fact, Koel’s client interface is a shameless rip-off of Spotify’s. You can search, you can sort, you can view by artists or albums, you can create playlists, you can like/unlike songs, and you can create other users to share the vibes. There are a couple of shortcut keys, too, for the nerds:
 
 * `F` to set the focus into global search box
-* `Enter` to play a song. If multiple songs are being selected, `Enter` to add them to the bottom of the queue, `Shift+Enter` queue them to top. Adding a `Shift` into the combo plays the first selected song right away.
+* `Enter` to play a song. If multiple songs are being selected, `Enter` adds them to the bottom of the queue, `Shift+Enter` queues them to top. Adding a `Shift` into the combo plays the first selected song right away.
 * `Space` to toggle playback
 * `J` to play the next song in queue
 * `K` to play the previous song in queue
