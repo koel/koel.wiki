@@ -78,10 +78,11 @@ Using the client component of Koel is dead simple. If you’ve ever used Spotify
 
 ## Mobile Support and Limitation
 
-The client component of Koel has a responsive GUI that displays fairly well on a mobile device. Certain functionalities are not available however, due to technology limitation. For instance:
+The client component of Koel has a responsive GUI that displays fairly well on a mobile device. Certain functionalities are not available however, some due to technology limitation, some my incompetence. For instance:
 
 * Shortcut keys don’t work (duh)
-* Seeking doens’t work
+* Scrolling is sluggish
+* Seeking doesn’t work
 * Volume must be controlled from the system level
 * Next songs can’t be played automatically if the browser is minimized, or if the device is locked
 * On iOS, next and previous songs can’t be controlled from Control Center or lock screen
