@@ -91,7 +91,7 @@ If you know how to fix these issues and enhance Koel’s experience, read on.
 
 ## Contribution
 
-I decided to write Koel out of my desperation of not being able to find a decent albeit simple streaming service that fits my needs. This is my very first hands-on with [Vue](http://vuejs.org/) and ES6, and the code must smell so bad. Heck, I don’t even know how to test the Vueify components! So, **any** contribution is much appreciated. Bug reports? Bug fixes? Code optimization? Test cases? Ideas? Documentation? Please send them my way, pretty please!
+I decided to write Koel out of my desperation of not being able to find a decent albeit simple streaming service that fits my needs. This is my very first hands-on with Vue and ES6, and the code must smell so bad. Heck, I don’t even know how to test the Vueify components! So, **any** contribution is much appreciated. Bug reports? Bug fixes? Code optimization? Tests? Ideas? Documentation? Please send them my way, pretty please!
 
 ## Credits
 
