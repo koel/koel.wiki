@@ -20,7 +20,10 @@ Since Koel is written in Vue and Laravel, it is assumed that your server has `np
 ```bash
 cd PUBLIC_DIR
 git clone https://github.com/phanan/koel.git .
-npm install # bower install and gulp will be executed post-installation
+npm install 
+# bower install and gulp should have ben executed post-installation
+# If for some reason they haven't, just manually execute them
+# bower install && gulp --production
 composer install
 ```
 
