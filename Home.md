@@ -96,9 +96,9 @@ The client component of Koel has a responsive GUI that displays fairly well on a
 * Scrolling is sluggish
 * Seeking doesn’t work
 * Volume must be controlled from the system level
-* Next songs can’t be played automatically if the browser is minimized, or if the device is locked
+* Next songs can’t be played automatically if the browser is minimized, or if the device is locked.
 * On iOS, next and previous songs can’t be controlled from Control Center or lock screen
-* I’m still struggling to force iOS to display the name of the current song instead of the ugly URL.
+* Again, in the Control Center or on lock screen, if you’re using Safari, the ugly URL is displayed instead of the song’s title.
 
 If you know how to fix these issues and enhance Koel’s experience, read on.
 
