@@ -32,8 +32,8 @@ After composer finishes its installation, modify `.env` with your details. Apart
 After `.env` has been populated, create the database and seed the initial data with:
 
 ```bash
-php artisan migrate -f
-php artisan db:seed -f
+php artisan migrate --force
+php artisan db:seed --force
 ```
 
 You should now be able to visit your website and log in with the configured adminstrator details, which can now be safely removed from `.env`.
