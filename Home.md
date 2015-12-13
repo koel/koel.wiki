@@ -47,6 +47,8 @@ You should now be able to visit your website and log in with the configured admi
 #### Scanning for Music
 Koel is simple. It doesn’t handle uploading. It doesn’t stream from Spotify. Instead, you upload your songs into a readable directory on your server – preferably outside of your web root dir – and configure Koel to scan and sync it. Such configuration can be found under Manage -> Settings.
 
+![](http://koel.phanan.net/dist/img/settings.png)
+
 You can also scan and sync the configured directory with the artisan `koel:sync` command:
 
 ```bash
