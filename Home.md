@@ -25,9 +25,12 @@ npm install
 # If for some reason they haven't, just manually execute them
 # bower install && gulp --production
 composer install
+
+# Copy .env.example to .env
+cp .env.example .env
 ```
 
-After composer finishes its installation, modify `.env` with your details. Apart from Laravel’s specific environment variables, Koel requires several others:
+Now modify `.env` with your details. Apart from Laravel’s specific environment variables, Koel requires several others:
 
 * `ADMIN_EMAIL`, `ADMIN_NAME`, `ADMIN_PASSWORD`: Details of the first and only administrator account.
 * `APP_MAX_SCAN_TIME`: The maximum duration for Koel to scan the configured directory for audio files, in seconds. Defaults to 600 (10 minutes). 
