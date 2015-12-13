@@ -38,6 +38,7 @@ After `.env` has been populated, create the database and seed the initial data w
 php artisan key:generate # may be ommited if you have set APP_KEY
 php artisan migrate --force
 php artisan db:seed --force
+php artisan serve        # if you're on a dev env
 ```
 
 You should now be able to visit your website and log in with the configured adminstrator details, which can now be safely removed from `.env`.
