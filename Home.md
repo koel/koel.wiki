@@ -25,9 +25,6 @@ npm install
 # If for some reason they haven't, just manually execute them
 # bower install && gulp --production
 composer install
-
-# Copy .env.example to .env
-cp .env.example .env
 ```
 
 Now modify `.env` with your details. Apart from Laravel’s specific environment variables, Koel requires several others:
