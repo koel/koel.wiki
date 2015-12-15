@@ -35,9 +35,7 @@ Now modify `.env` with your details. Apart from Laravel’s specific environment
 After `.env` has been populated, create the database and seed the initial data with:
 
 ```bash
-php artisan key:generate # may be omitted if you have set APP_KEY
-php artisan migrate --force
-php artisan db:seed --force
+php artisan init
 php artisan serve        # if you're on a dev env
 ```
 
