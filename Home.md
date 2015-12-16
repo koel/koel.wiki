@@ -67,11 +67,19 @@ As of current, Koel recognizes two audio extensions: `.mp3` and `.ogg`. Others, 
 
 ### Streaming Music
 
-Out of the box Koel supports two so-called “streaming methods”: using native PHP `readfile()` and via Apache’s [mod_xsendfile](https://tn123.org/mod_xsendfile/). While the former works, the latter is wayyy faster and much, much, much more stable, thus highly recommended. I can’t stress this enough: 
+Koel supports three streaming methods which can be configured via a `STREAMING_METHOD` setting in `.env` file.
 
-> _Always_ install `mod_xsendfile` for Apache if you can. It shouldn’t take more than 15 minutes, and there’s no extra configuration for Koel to recognize and use it for music streaming.
+* `php`: Stream via native PHP `readfile()`. This is the default method, and the slowest and most unstable one. **Only use this method if you can’t others.**
+* `x-sendfile`: Stream via Apache’s [mod_xsendfile](https://tn123.org/mod_xsendfile/) module. You’ll need to install and configure the module manually. A sample configuration is as following:
+``` apacheconf
+LoadModule xsendfile_module   libexec/apache2/mod_xsendfile.so
 
-In a next version, support for nginx’s `X-Accel-Redirect` may also be added.
+<IfModule xsendfile_module>
+  XSendFile on
+  XSendFilePath /var/www/koel
+</IfModule>
+```
+* `x-accel-redirect`: Stream via nginx’s [X-Accel](https://www.nginx.com/resources/wiki/start/topics/examples/x-accel/) module. Refer to `nginx.conf.example` for a sample nginx configuration file.
 
 ## Usage
 
