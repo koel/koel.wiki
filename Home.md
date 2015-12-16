@@ -67,7 +67,7 @@ As of current, Koel recognizes two audio extensions: `.mp3` and `.ogg`. Others, 
 
 ### Streaming Music
 
-Koel supports three streaming methods which can be configured via a `STREAMING_METHOD` setting in `.env` file.
+Koel supports three streaming methods which can be configured via a `STREAMING_METHOD` setting in `.env` file:
 
 * `php`: Stream via native PHP `readfile()`. This is the default method, and the slowest and most unstable one. **Only use this method if you can’t others.**
 * `x-sendfile`: Stream via Apache’s [mod_xsendfile](https://tn123.org/mod_xsendfile/) module. You’ll need to install and configure the module manually. A sample configuration is as following:
