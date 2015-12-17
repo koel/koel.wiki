@@ -1,0 +1,19 @@
+## Troubleshooting
+
+So you’re encountering an error. Relax. This document is here to help.
+
+##### You receive a `file_get_contents(public/build/rev-manifest.json): failed to open stream: No such file or directory` error
+
+Solution: Run `npm install`, or `bower install && gulp --production`.
+
+##### You receive a `Integrity constraint violation: 1062 Duplicate entry  for key 'artists_name_unique'` error when scanning
+
+Solution: Set your database and table collation to `utf8_unicode_ci`.
+
+##### You receive an &lt;input random strings here&gt; error when running `npm install`
+
+Solution: 99% of the time this has little to do with Koel, but with your node/npm/gulp installation. Deleting `node_modules` and rerunning the command sometimes help. Otherwise, Google is your friend. 
+
+##### The song stops playing and you receive a `Failed to load resource: net::ERR_CONTENT_LENGTH_MISMATCH` error
+
+Solution: This usually happens with the native `php` [streaming method](https://github.com/phanan/koel/wiki#streaming-music). Opt for a `x-sendfile` or `x-accel-redirect` if possible.
