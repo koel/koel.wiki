@@ -41,6 +41,8 @@ php artisan serve        # if you're on a dev env
 
 You should now be able to visit your website and log in with the configured adminstrator details, which can now be safely removed from `.env`.
 
+If you're on Debian, here’s an [unofficial installation guide](https://gist.github.com/bplower/613a99156d603abac083).
+
 ## Configuration
 
 #### Scanning for Music
