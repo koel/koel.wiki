@@ -1,5 +1,3 @@
-## Troubleshooting
-
 So you’re encountering an error. Relax. This document is here to help.
 
 ##### You receive a `file_get_contents(public/build/rev-manifest.json): failed to open stream: No such file or directory` error
@@ -17,3 +15,7 @@ Solution: 99% of the time this has little to do with Koel, but with your node/np
 ##### The song stops playing and you receive a `Failed to load resource: net::ERR_CONTENT_LENGTH_MISMATCH` error
 
 Solution: This usually happens with the native `php` [streaming method](https://github.com/phanan/koel/wiki#streaming-music). Opt for a `x-sendfile` or `x-accel-redirect` if possible.
+
+##### Koel doesn’t play the next song when you lock your phone.
+
+Solution: Actually, no solution yet. This is a limitation for mobile browsers. A workaround can be using Google Chrome, which is able to continue playback on an iOS device even when the device is locked, as long as it remains the active app. 
