@@ -99,7 +99,7 @@ The client component of Koel has a responsive GUI that displays fairly well on a
 
 * Shortcut keys don’t work (duh)
 * Seeking doesn’t work
-* Volume must be controlled from the system level
+* Volume must be controlled from a system level
 * ~~Next songs can’t be played automatically if the browser is minimized, or if the device is locked~~ Update: On iOS, Google Chrome can still play next songs even if the device is locked, as long as the browser remains maximized.
 * On iOS, next and previous songs can’t be controlled from Control Center or lock screen
 * Again, in the Control Center or on lock screen, if you’re using Safari, the ugly URL is displayed instead of the song’s title.
