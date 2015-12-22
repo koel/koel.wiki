@@ -65,7 +65,7 @@ Of course this command can be added as a cron job, for example to run every midn
 0 0 * * * cd /home/user/webapps/koel/ && /usr/local/bin/php70 artisan koel:sync >/dev/null 2>&1
 ```
 
-As of current, Koel recognizes two audio extensions: `.mp3` and `.ogg`. Others, like `.aac`, may be added in the future.
+As of current, Koel recognizes three audio extensions: `.mp3`, `.ogg`, and `.m4a` (experimental). Others, like `.fla`, may be added in the future.
 
 ### Streaming Music
 
