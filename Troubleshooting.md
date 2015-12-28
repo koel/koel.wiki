@@ -12,6 +12,16 @@ Solution: Set your database and table collation to `utf8_unicode_ci`.
 
 Solution: 99% of the time this has little to do with Koel, but with your node/npm/gulp installation. Deleting `node_modules` and rerunning the command sometimes help. Otherwise, Google is your friend. 
 
+##### You receive a `SQLSTATE[HY000] [1044] Access denied for user ''@'localhost' to database 'forge'` error even though you swear to God you have filled the correct database credentials into `.env` file
+
+Solution: Look for a space somewhere in other configuration entries in `.env`, for example:
+
+```
+ADMIN_NAME=Koel Admin
+               ^___ Here you go
+```
+Wrap the string in quotes and you’re set.
+
 ##### The song stops playing and you receive a `Failed to load resource: net::ERR_CONTENT_LENGTH_MISMATCH` error
 
 Solution: This usually happens with the native `php` [streaming method](https://github.com/phanan/koel/wiki#streaming-music). Opt for a `x-sendfile` or `x-accel-redirect` if possible.
