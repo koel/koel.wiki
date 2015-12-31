@@ -76,7 +76,7 @@ Koel supports three streaming methods which can be configured via a `STREAMING_M
 ``` apacheconf
 LoadModule xsendfile_module   libexec/apache2/mod_xsendfile.so
 
-<IfModule xsendfile_module>
+<IfModule mod_xsendfile.c>
   XSendFile on
   XSendFilePath /var/www/koel
 </IfModule>
