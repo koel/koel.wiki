@@ -20,6 +20,7 @@ Since Koel is written in Vue and Laravel, it is assumed that your server has `np
 ```bash
 cd PUBLIC_DIR
 git clone https://github.com/phanan/koel.git .
+git checkout v1.1.2 # Find the latest stable tag here: https://github.com/phanan/koel/tags
 NODE_ENV=production
 npm install 
 # bower install and gulp should have been executed post-installation
