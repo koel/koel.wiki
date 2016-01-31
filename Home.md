@@ -20,13 +20,7 @@ Since Koel is written in Vue and Laravel, it is assumed that your server has `np
 ```bash
 cd PUBLIC_DIR
 git clone https://github.com/phanan/koel.git .
-git checkout v1.1.2 # Find the latest stable tag here: https://github.com/phanan/koel/tags
-NODE_ENV=production
-npm install 
-# bower install and gulp should have been executed post-installation
-# If for some reason they haven't, just manually execute them
-# bower install && gulp --production
-composer install
+git checkout v2.0.0 # Check out the latest version at https://github.com/phanan/koel/releases
 ```
 
 Now modify `.env` with your details. Apart from Laravel’s specific environment variables, Koel requires several others:
@@ -34,16 +28,19 @@ Now modify `.env` with your details. Apart from Laravel’s specific environment
 * `ADMIN_EMAIL`, `ADMIN_NAME`, `ADMIN_PASSWORD`: Details of the first and only administrator account.
 * `APP_MAX_SCAN_TIME`: The maximum duration for Koel to scan the configured directory for audio files, in seconds. Defaults to 600 (10 minutes). 
 
-After `.env` has been populated, create the database and seed the initial data with:
+After `.env` has been populated, init your Koel instance with
 
 ```bash
-php artisan init
-php artisan serve        # if you're on a dev env
+php artisan koel:init
 ```
 
 You should now be able to visit your website and log in with the configured adminstrator details, which can now be safely removed from `.env`.
 
 If you're on Debian, here’s an [unofficial installation guide](https://gist.github.com/bplower/613a99156d603abac083).
+
+## Upgrade
+
+Check out [Releases](https://github.com/phanan/koel/releases) for upgrade guides corresponding to your Koel versio.
 
 ## Configuration
 
@@ -67,7 +64,7 @@ Of course this command can be added as a cron job, for example to run every midn
 0 0 * * * cd /home/user/webapps/koel/ && /usr/local/bin/php70 artisan koel:sync >/dev/null 2>&1
 ```
 
-As of current, Koel recognizes three audio extensions: `.mp3`, `.ogg`, and `.m4a` (experimental). Others, like `.fla`, may be added in the future.
+As of current, Koel recognizes these audio extensions: `.mp3`, `.ogg`, `.m4a` (experimental), and `.flac` (experimental with some limitations). Others may be added in the future.
 
 ### Streaming Music
 
@@ -101,10 +98,10 @@ The client component of Koel has a responsive GUI that displays fairly well on a
 
 * Shortcut keys don’t work (duh)
 * Seeking doesn’t work
+* Equalizer may *not* work
 * Volume must be controlled from a system level
 * ~~Next songs can’t be played automatically if the browser is minimized, or if the device is locked~~ Update: On iOS, Google Chrome can still play next songs even if the device is locked, as long as the browser remains maximized.
 * On iOS, next and previous songs can’t be controlled from Control Center or lock screen
-* Again, in the Control Center or on lock screen, if you’re using Safari, the ugly URL is displayed instead of the song’s title.
 
 If you know how to fix these issues and enhance Koel’s experience, read on.
 
@@ -115,7 +112,7 @@ I decided to write Koel out of my desperation of not being able to find a decent
 ## Credits
 
 Koel is built on the shoulder of the giants. My sincere thanks go to:
-* Evan You for the awesome Vue.
+* Evan You for the awesome Vue
 * Taylor Otwell and Graham Campbell for their work on the rocksolid Laravel
 * Jeffrey Way for Laravel Elixir and the amazing Vue series on Laracasts
 * The authors of all JavaScript and PHP packages used in the project – I’ve literally got the best of both worlds.
