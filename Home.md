@@ -40,7 +40,7 @@ If you're on Debian, here’s an [unofficial installation guide](https://gist.gi
 
 ## Upgrade
 
-Check out [Releases](https://github.com/phanan/koel/releases) for upgrade guides corresponding to your Koel versio.
+Check out [Releases](https://github.com/phanan/koel/releases) for upgrade guides corresponding to your Koel version.
 
 ## Configuration
 
