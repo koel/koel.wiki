@@ -66,7 +66,9 @@ Of course this command can be added as a cron job, for example to run every midn
 
 As of current, Koel recognizes these audio extensions: `.mp3`, `.ogg`, `.m4a` (experimental), and `.flac` (experimental with some limitations). Others may be added in the future.
 
-### Streaming Music
+> Note: Due to file system constraints, Koel doesn’t support storing your media with Object Storage providers (for example Amazon S3 or Basho Riak). If you must though, here’s an [unofficial guide on how to use Amazon S3 with Koel](https://gist.github.com/heyarne/2823f0c1eac9ad41c7ecfb21f2bec9cb) – use it at your own risk.
+
+#### Streaming Music
 
 Koel supports three streaming methods which can be configured via a `STREAMING_METHOD` setting in `.env` file:
 
