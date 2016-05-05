@@ -26,7 +26,7 @@ git checkout v2.2.0 # Check out the latest version at https://github.com/phanan/
 Now modify `.env` with your details. Apart from Laravel’s specific environment variables, Koel requires several others:
 
 * `ADMIN_EMAIL`, `ADMIN_NAME`, `ADMIN_PASSWORD`: Details of the first and only administrator account.
-* `APP_MAX_SCAN_TIME`: The maximum duration for Koel to scan the configured directory for audio files, in seconds. Defaults to 600 (10 minutes). Note: This value has no effect for command line scanning (see below).
+* `APP_MAX_SCAN_TIME`: The maximum duration for Koel to scan the configured directory for audio files, in seconds. Defaults to 600 (10 minutes). Note: This value has no effect for command line scanning (see [below](#scanning-for-music)).
 
 After `.env` has been populated, init your Koel instance with
 
