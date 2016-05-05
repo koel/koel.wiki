@@ -12,7 +12,7 @@ Koel has two components, each has its own set of requirements:
 * A capable web server. 
 
 #### Client
-* Any decent web browser will do – Koel has been tested on Chrome 47, Firefox 42, Safari 8 and Opera 34. In theory, Edge should work fine as well. 
+* Any decent web browser will do – Koel has been tested on Chrome 47, Firefox 42, Safari 8, Opera 34, and Edge.
 
 ## Installation
 Since Koel is written in Vue and Laravel, it is assumed that your server has `npm` and `composer` installed. From your console, run the following commands:
