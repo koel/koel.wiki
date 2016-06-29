@@ -1,21 +1,23 @@
 ![Showcase](http://koel.phanan.net/dist/img/showcase.png)
 
-**Koel** (also styled as **koel**, with a lowercase k) is a simple web-based personal audio streaming service written in [Vue](http://vuejs.org/) at the client side and [Laravel](http://laravel.com/) on server side. Targetting web developers, Koel embraces some of the more modern web technologies – flexbox, audio and drag-and-drop API to name a few – to do its job.
+**Koel** (also styled as **koel**, with a lowercase k) is a simple web-based personal audio streaming service written in [Vue](http://vuejs.org/) at the client side and [Laravel](http://laravel.com/) on the server side. Targeting web developers, Koel embraces some of the more modern web technologies – flexbox, audio and drag-and-drop API to name a few – to do its job.
 
 ## Requirements
 
 Koel has two components, each has its own set of requirements:
 
 #### Server
-* PHP 5.6 or later – PHP 7.0 is well tested
+* PHP 5.6 or later – PHP 7.0 is well tested. Consider setting `memory_limit` to a good value (512M or better) if you have a big library.
 * MySQL or MariaDB. Actually, any DBMS supported by Laravel should work.
-* A capable web server. 
+* NodeJS latest stable with `npm` for VueJS to work
+* `composer` for Laravel
+* Apache or Nginx.
 
 #### Client
 * Any decent web browser will do – Koel has been tested on Chrome 47, Firefox 42, Safari 8, Opera 34, and Edge.
 
 ## Installation
-Since Koel is written in Vue and Laravel, it is assumed that your server has `npm` and `composer` installed. From your console, run the following commands:
+From your console, run the following commands:
 
 ```bash
 cd PUBLIC_DIR
