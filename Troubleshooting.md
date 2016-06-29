@@ -1,4 +1,4 @@
-So you’re encountering an error. Relax. This document is here to help.
+So you’re encountering an error. Don’t panic. This document is here to help.
 
 ##### You receive a `file_get_contents(public/build/rev-manifest.json): failed to open stream: No such file or directory` error
 
@@ -12,7 +12,7 @@ Solution: Set your database and table collation to `utf8_unicode_ci`.
 
 Solution: 99% of the time this has little to do with Koel, but with your node/npm/gulp installation. Deleting `node_modules` and rerunning the command sometimes help. Otherwise, Google is your friend. 
 
-##### You receive a `SQLSTATE[HY000] [1044] Access denied for user ''@'localhost' to database 'forge'` error even though you swear to God you have filled the correct database credentials into `.env` file
+##### You receive an `SQLSTATE[HY000] [1044] Access denied for user ''@'localhost' to database 'forge'` error even though you'd swear to God you have filled the correct database credentials into `.env` file
 
 Solution: Look for a space somewhere in other configuration entries in `.env`, for example:
 
