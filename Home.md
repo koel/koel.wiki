@@ -36,7 +36,7 @@ After `.env` has been populated, init your Koel instance with
 php artisan koel:init
 ```
 
-You should now be able to visit your website and log in with the configured adminstrator details, which can now be safely removed from `.env`.
+You should now be able to visit your website and log in with the configured administrator details, which can now be safely removed from `.env`.
 
 If you're on Debian, here’s an [unofficial installation guide](https://gist.github.com/bplower/613a99156d603abac083).
 
@@ -68,7 +68,7 @@ Of course this command can be added as a cron job, for example to run every midn
 
 As of current, Koel recognizes these audio extensions: `.mp3`, `.ogg`, `.m4a` (experimental), and `.flac` (experimental with some limitations). Others may be added in the future.
 
-> Note: Due to file system constraints, Koel doesn’t support storing your media with Object Storage providers (for example Amazon S3 or Basho Riak). If you must though, here’s an [unofficial guide on how to use Amazon S3 with Koel](https://gist.github.com/heyarne/2823f0c1eac9ad41c7ecfb21f2bec9cb) – use it at your own risk.
+> Note: Due to file system constraints, Koel doesn’t support storing your media with Object Storage providers (for example Amazon S3 or Basho Riak). If you must, though, here’s an [unofficial guide on how to use Amazon S3 with Koel](https://gist.github.com/heyarne/2823f0c1eac9ad41c7ecfb21f2bec9cb) – use it at your own risk.
 
 #### Streaming Music
 
@@ -98,7 +98,7 @@ Using the client component of Koel is dead simple. If you’ve ever used Spotify
 
 ## Mobile Support and Limitation
 
-The client component of Koel has a responsive GUI that displays fairly well on a mobile device. Certain functionalities are not available however, some due to technology limitation, some my incompetence. For instance:
+The client component of Koel has a responsive GUI that displays fairly well on a mobile device. Certain functionalities are not available, however, some due to technology limitation, some my incompetence. For instance:
 
 * Shortcut keys don’t work (duh)
 * ~~Seeking doesn’t work~~
