@@ -68,7 +68,9 @@ Of course this command can be added as a cron job, for example to run every midn
 
 As of current, Koel recognizes these audio extensions: `.mp3`, `.ogg`, `.m4a` (experimental), and `.flac` (experimental with some limitations). Others may be added in the future.
 
-> Note: Due to file system constraints, Koel doesn’t support storing your media with Object Storage providers (for example Amazon S3 or Basho Riak). If you must, though, here’s an [unofficial guide on how to use Amazon S3 with Koel](https://gist.github.com/heyarne/2823f0c1eac9ad41c7ecfb21f2bec9cb) – use it at your own risk.
+> ~~Note: Due to file system constraints, Koel doesn’t support storing your media with Object Storage providers (for example Amazon S3 or Basho Riak). If you must, though, here’s an [unofficial guide on how to use Amazon S3 with Koel](https://gist.github.com/heyarne/2823f0c1eac9ad41c7ecfb21f2bec9cb) – use it at your own risk.~~ Update: Starting from v3.0.0, you can use Koel with Amazon S3. Refer to [Release Notes](https://github.com/phanan/koel/releases/tag/v3.0.0) for installation instructions.
+
+Starting from v2.1.0, you can watch a directory and sync on the fly with `inotifywait`. See [Release Notes](https://github.com/phanan/koel/releases/tag/v2.1.0) for instructions.
 
 #### Streaming Music
 
@@ -85,6 +87,8 @@ LoadModule xsendfile_module   libexec/apache2/mod_xsendfile.so
 </IfModule>
 ```
 * `x-accel-redirect`: Use nginx’s [X-Accel](https://www.nginx.com/resources/wiki/start/topics/examples/x-accel/) module. Refer to `nginx.conf.example` for a sample nginx configuration file.
+
+> Note: `STREAMING_METHOD` doesn't have effects if you're serving songs from Amazon S3.
 
 ## Usage
 
@@ -117,6 +121,6 @@ I decided to write Koel out of my desperation of not being able to find a decent
 
 Koel is built on the shoulder of the giants. My sincere thanks go to:
 * Evan You for the awesome Vue
-* Taylor Otwell and Graham Campbell for their work on the rocksolid Laravel
+* Taylor Otwell and Graham Campbell for their work on the rock solid Laravel
 * Jeffrey Way for Laravel Elixir and the amazing Vue series on Laracasts
 * The authors of all JavaScript and PHP packages used in the project – I’ve literally got the best of both worlds.
