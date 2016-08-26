@@ -2,7 +2,7 @@ So you’re encountering an error. Don’t panic. This document is here to help.
 
 ##### You receive a `file_get_contents(public/build/rev-manifest.json): failed to open stream: No such file or directory` error
 
-Solution: Run `npm install`, or `bower install && gulp --production`.
+Solution: Run `npm install`.
 
 ##### You receive a `Integrity constraint violation: 1062 Duplicate entry  for key 'artists_name_unique'` error when scanning
 
