@@ -7,11 +7,9 @@
 Koel has two components, each has its own set of requirements:
 
 #### Server
-* PHP 5.6 or later – PHP 7.0 is well tested. Consider setting `memory_limit` to a good value (512M or better) if you have a big library.
+* [All requirements by Laravel](https://laravel.com/docs/5.3/installation) – PHP, OpenSSL, composer and such. Consider setting PHP's `memory_limit` to a good value (512M or better) if you have a big library.
 * MySQL or MariaDB. Actually, any DBMS supported by Laravel should work.
 * NodeJS latest stable with `npm` for VueJS to work
-* `composer` for Laravel
-* Apache or Nginx.
 
 #### Client
 * Any decent web browser will do – Koel has been tested on Chrome 47, Firefox 42, Safari 8, Opera 34, and Edge.
@@ -26,8 +24,9 @@ git checkout v2.2.0 # Check out the latest version at https://github.com/phanan/
 composer install
 ```
 
-Now modify `.env` with your details. Apart from Laravel’s specific environment variables, Koel requires several others:
+Now modify `.env` with your details. These are the minimum settings that you need to fill in:
 
+* `DB_CONNECTION`, `DB_HOST`, `DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD`
 * `ADMIN_EMAIL`, `ADMIN_NAME`, `ADMIN_PASSWORD`: Details of the first and only administrator account.
 * `APP_MAX_SCAN_TIME`: The maximum duration for Koel to scan the configured directory for audio files, in seconds. Defaults to 600 (10 minutes). Note: This value has no effect for command line scanning (see [below](#scanning-for-music)).
 
