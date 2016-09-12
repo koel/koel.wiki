@@ -23,6 +23,7 @@ From your console, run the following commands:
 cd PUBLIC_DIR
 git clone https://github.com/phanan/koel.git .
 git checkout v2.2.0 # Check out the latest version at https://github.com/phanan/koel/releases
+composer install
 ```
 
 Now modify `.env` with your details. Apart from Laravel’s specific environment variables, Koel requires several others:
