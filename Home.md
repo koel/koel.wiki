@@ -7,9 +7,9 @@
 Koel has two components, each has its own set of requirements:
 
 #### Server
-* [All requirements by Laravel](https://laravel.com/docs/5.3/installation) – PHP, OpenSSL, composer and such. Consider setting PHP's `memory_limit` to a good value (512M or better) if you have a big library.
+* [All requirements by Laravel](https://laravel.com/docs/5.3/installation) – PHP, OpenSSL, [composer](https://getcomposer.org/) and such. Consider setting PHP's `memory_limit` to a good value (512M or better) if you have a big library.
 * MySQL or MariaDB. Actually, any DBMS supported by Laravel should work.
-* NodeJS latest stable with `npm` for VueJS to work
+* NodeJS latest stable with [`yarn`](https://yarnpkg.com) for VueJS to work
 
 #### Client
 * Any decent web browser will do – Koel has been tested on Chrome 47, Firefox 42, Safari 8, Opera 34, and Edge.
@@ -20,7 +20,7 @@ From your console, run the following commands:
 ```bash
 cd PUBLIC_DIR
 git clone https://github.com/phanan/koel.git .
-git checkout v2.2.0 # Check out the latest version at https://github.com/phanan/koel/releases
+git checkout v3.4.0 # Check out the latest version at https://github.com/phanan/koel/releases
 composer install
 ```
 
@@ -108,19 +108,15 @@ The client component of Koel has a responsive GUI that displays fairly well on a
 * ~~Seeking doesn’t work~~
 * Equalizer may *not* work
 * Volume must be controlled from a system level
-* ~~Next songs can’t be played automatically if the browser is minimized, or if the device is locked~~ Update: On iOS, Google Chrome can still play next songs even if the device is locked, as long as the browser remains maximized.
-* On iOS, next and previous songs can’t be controlled from Control Center or lock screen
+* ~~Next songs can’t be played automatically if the browser is minimized, or if the device is locked~~ Update: On iOS, it appears that Google Chrome can still play next songs even if the device is locked, as long as the browser remains maximized.
+* Next and previous songs can’t be controlled from Control Center or lock screen
 
 If you know how to fix these issues and enhance Koel’s experience, read on.
 
 ## Contribution
 
-I decided to write Koel out of my desperation of not being able to find a decent albeit simple streaming service that fits my needs. This is my very first hands-on with Vue and ES6, and the code must smell so bad. Heck, I don’t even know how to test the Vueify components! So, **any** contribution is much appreciated. Bug reports? Bug fixes? Code optimization? Tests? Ideas? Documentation? Please send them my way, pretty please!
+I decided to write Koel out of my desperation of not being able to find a decent _and_ simple streaming service that fits my needs. This is my very first hands-on with Vue and ES6, and the code must smell so bad. So, **any** contribution is much appreciated. Bug reports? Bug fixes? Code optimization? Tests? Ideas? Documentation? Please keep them coming!
 
 ## Credits
 
-Koel is built on the shoulder of the giants. My sincere thanks go to:
-* Evan You for the awesome Vue
-* Taylor Otwell and Graham Campbell for their work on the rock solid Laravel
-* Jeffrey Way for Laravel Elixir and the amazing Vue series on Laracasts
-* The authors of all JavaScript and PHP packages used in the project – I’ve literally got the best of both worlds.
+Koel is built on the shoulder of the giants. My sincere thanks go to the guys behind Vue, Laravel, as well as all JavaScript and PHP packages used in the project.
