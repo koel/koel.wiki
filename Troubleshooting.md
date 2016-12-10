@@ -2,7 +2,11 @@ So you’re encountering an error. Don’t panic. This document is here to help.
 
 ##### You receive a `file_get_contents(public/build/rev-manifest.json): failed to open stream: No such file or directory` error
 
-Solution: Run `npm install`.
+Solution: Run `yarn install` or `npm install`. You can also try running `gulp --production` directly.
+
+##### You received a `Class 'Pusher' not found` error
+
+Solution: Add or set `BROADCAST_DRIVER=log` in your `.env` file. This will make `log` the default broadcast driver and not `Pusher`.
 
 ##### You receive a `Integrity constraint violation: 1062 Duplicate entry  for key 'artists_name_unique'` error when scanning
 
@@ -28,4 +32,4 @@ Solution: This usually happens with the native `php` [streaming method](https://
 
 ##### Koel doesn’t play the next song when you lock your phone.
 
-Solution: Actually, no solution yet. This is a limitation for mobile browsers. A workaround can be using Google Chrome, which is able to continue playback on an iOS device even when the device is locked, as long as it remains the active app. 
+Solution: Actually, no solution yet. This is a limitation for mobile browsers. A workaround can be using Google Chrome, which *seems* to be able to continue playback on an iOS device even when the device is locked, as long as it remains the active app. 
