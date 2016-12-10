@@ -4,7 +4,7 @@ So you’re encountering an error. Don’t panic. This document is here to help.
 
 Solution: Run `yarn install` or `npm install`. You can also try running `gulp --production` directly.
 
-##### You received a `Class 'Pusher' not found` error
+##### You receive a `Class 'Pusher' not found` error
 
 Solution: Add or set `BROADCAST_DRIVER=log` in your `.env` file. This will make `log` the default broadcast driver and not `Pusher`.
 
